@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T09:22:19.154Z",
+  "updatedAt": "2027-01-01T17:58:20.073Z",
   "streamfab": {
     "label": "StreamFab",
     "total": 1595,
@@ -4256,7 +4256,7 @@
     },
     "dataStatus": {
       "sourceUpdatedAt": "2026-08-19",
-      "calculatedAt": "2027-01-01T09:22:19.211Z",
+      "calculatedAt": "2027-01-01T17:58:20.121Z",
       "dataThrough": "2026-08-19",
       "periodComplete": false,
       "missingDates": [
@@ -4962,6 +4962,6 @@
         "message": "最近 2 个周次实际值为空，AIO-BO 可能未按时更新"
       }
     ],
-    "checkedAt": "2027-01-01T09:22:19.214Z"
+    "checkedAt": "2027-01-01T17:58:20.123Z"
   }
 }

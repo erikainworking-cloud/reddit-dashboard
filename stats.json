@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:24:09.134Z",
+  "updatedAt": "2027-01-02T08:49:47.897Z",
   "streamfab": {
     "label": "StreamFab",
     "total": 1595,
@@ -4256,7 +4256,7 @@
     },
     "dataStatus": {
       "sourceUpdatedAt": "2026-08-19",
-      "calculatedAt": "2027-01-01T23:24:09.210Z",
+      "calculatedAt": "2027-01-02T08:49:47.966Z",
       "dataThrough": "2026-08-19",
       "periodComplete": false,
       "missingDates": [
@@ -4944,7 +4944,7 @@
       {
         "source": "aioBo.streamfab",
         "level": "warning",
-        "message": "AIO-BO 数据已 140 天未更新（最后：2026-08-14）"
+        "message": "AIO-BO 数据已 141 天未更新（最后：2026-08-14）"
       },
       {
         "source": "aioBo.streamfab",
@@ -4954,7 +4954,7 @@
       {
         "source": "aioBo.dvdfab",
         "level": "warning",
-        "message": "AIO-BO 数据已 140 天未更新（最后：2026-08-14）"
+        "message": "AIO-BO 数据已 141 天未更新（最后：2026-08-14）"
       },
       {
         "source": "aioBo.dvdfab",
@@ -4962,6 +4962,6 @@
         "message": "最近 2 个周次实际值为空，AIO-BO 可能未按时更新"
       }
     ],
-    "checkedAt": "2027-01-01T23:24:09.215Z"
+    "checkedAt": "2027-01-02T08:49:47.970Z"
   }
 }
